@@ -66,7 +66,7 @@ As instruções são codificadas em 16 bits, sendo os 5 bits mais significativos
 
 ## Como Usar
 
-1.  **Abra o arquivo `index.html` em um navegador web.**
+1.  **Acesse o site [Simulador Microprocessador Didático](https://luk4w.github.io/microdidatico/)**.
 2.  **Escreva seu código:** No "Editor de Código", digite seu programa em Assembly. Você pode usar o código de exemplo como ponto de partida.
 
     ```assembly
